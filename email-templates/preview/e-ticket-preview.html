@@ -1,0 +1,265 @@
+<!--
+============================================================================
+ MAJALENGKA HALF MARATHON 21.1 — PREMIUM DIGITAL RACE TICKET
+ Template EmailJS: E-TICKET PESERTA
+============================================================================
+
+ CARA PAKAI (ringkas — panduan lengkap: docs/EMAILJS_SETUP.md):
+
+ 1. EmailJS Dashboard → Email Templates → New Template.
+ 2. Nama template : "E-Ticket Majalengka Half Marathon 21.1"
+    Subject        : E-Ticket TKT-MHM27-00001 — MAJALENGKA HALF MARATHON 21.1
+    Content        : tempel SELURUH kode di bawah mulai dari <table> pertama
+                     (tanpa komentar HTML ini).
+ 3. Simpan → salin Template ID → set secret:
+      supabase secrets set EMAILJS_TEMPLATE_ID=<template_id_baru>
+
+ VARIABEL yang dipakai template ini (dikirim otomatis oleh Edge Function
+ "admin-confirm-payment" / "dispatch-deliveries" — nilai sudah di-escape):
+
+   Rani Kusumawati (DUMMY)              nama lengkap peserta
+   rani.dummy@example.com             email peserta (identitas penerima)
+   MAJALENGKA HALF MARATHON 21.1           MAJALENGKA HALF MARATHON 21.1
+   MHM27-00001  MHM27-00001
+   TKT-MHM27-00001        TKT-MHM27-00001
+   Half Marathon Open (DUMMY)        kategori lomba
+   Confirmed — Pembayaran Terverifikasi       "Confirmed — Pembayaran Terverifikasi"
+   Minggu, 18 Juli 2027           Minggu, 18 Juli 2027
+   Majalengka Kota       Majalengka Kota
+   preview-assets/qr-dummy.png          URL gambar QR (signed URL, storage privat)
+   #dummy-download         URL unduh PDF e-ticket (signed URL)
+   Panitia MAJALENGKA HALF MARATHON 21.1 — DitiketinAja       penyelenggara
+   admin@ditiketinaja.com        admin@ditiketinaja.com
+   RANI 21 M +62 811-2344-742 https://wa.me/628112344742
+   preview-assets/logo-putih.png https://ditiketinaja.com https://www.instagram.com/ditiketinaja_/ https://www.tiktok.com/@ditiketinaja_
+
+ Kompabilitas: tabel HTML + CSS inline, tanpa JavaScript — aman untuk Gmail,
+ Outlook (web & desktop), Apple Mail, dan aplikasi email mobile.
+============================================================================
+-->
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<title>E-Ticket TKT-MHM27-00001 — MAJALENGKA HALF MARATHON 21.1</title>
+<style>
+  /* Fallback agar aman di klien yang menghapus <style> (Outlook desktop):      */
+  /* seluruk styling utama juga tertanam inline pada setiap elemen.             */
+  @media only screen and (max-width:600px){
+    .container{width:100%!important}
+    .info-table td{display:block!important;width:100%!important;box-sizing:border-box!important;padding-left:18px!important;padding-right:18px!important}
+    .stack-cell{display:block!important;width:100%!important;max-width:100%!important}
+    .cta-button{width:100%!important;box-sizing:border-box!important}
+  }
+</style>
+</head>
+<!-- PRATINJAU DUMMY — bukan email sungguhan. Nilai apa pun di sini fiktif. -->
+<body style="margin:0;padding:0;width:100%;background-color:#eef1f6">
+
+<!-- Preheader (cuplikan kotak masuk) -->
+<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:#eef1f6">
+  Pembayaran terverifikasi — E-Ticket TKT-MHM27-00001 Anda telah diterbitkan. Simpan email ini dan tunjukkan QR Code saat race pack collection.
+</div>
+
+<div style="max-width:600px;margin:0 auto;padding:10px;font-family:Arial,sans-serif;font-size:11px;color:#8b97a8;text-align:center;border:1px dashed #c6cfdc;border-radius:8px">
+  PRATINJAU TEMPLATE — DATA DUMMY (untuk pengujian tampilan Gmail/Outlook/mobile)
+</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#eef1f6;border-collapse:collapse">
+<tr>
+<td align="center" style="padding:24px 12px 32px 12px">
+
+  <!-- ===================== KARTU UTAMA ===================== -->
+  <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #d8dde6;border-collapse:collapse">
+
+    <!-- ============ A. HEADER — identitas acara + label resmi ============ -->
+    <tr>
+      <td style="background-color:#00054a;padding:30px 28px 26px 28px;text-align:center;border-bottom:4px solid #d4af37">
+        <a href="https://ditiketinaja.com" target="_blank" rel="noopener" style="text-decoration:none">
+          <img src="preview-assets/logo-putih.png" width="92" height="92" alt="Logo MAJALENGKA HALF MARATHON 21.1" style="display:block;margin:0 auto 14px auto;width:92px;height:92px;border:2px solid #d4af37;border-radius:14px;background-color:#ffffff">
+        </a>
+        <div style="font-family:Arial,Helvetica,sans-serif;font-size:10px;letter-spacing:4px;font-weight:bold;color:#f4d77d;text-transform:uppercase;margin:0 0 8px 0">
+          ✦ OFFICIAL E-TICKET ✦
+        </div>
+        <div style="font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:1.25;font-weight:bold;color:#ffffff;letter-spacing:1px;margin:0">
+          MAJALENGKA HALF MARATHON 21.1
+        </div>
+        <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#c3cbe0;letter-spacing:2px;margin-top:8px">
+          Minggu, 18 Juli 2027 · Majalengka Kota
+        </div>
+      </td>
+    </tr>
+
+    <!-- ============ B. GREETING — sapaan personal ============ -->
+    <tr>
+      <td style="padding:30px 28px 8px 28px">
+        <p style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#1c2230;margin:0 0 12px 0">
+          Halo <strong>Rani Kusumawati (DUMMY)</strong>,
+        </p>
+        <p style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#1c2230;margin:0">
+          Selamat! Pembayaran pendaftaran Anda telah <strong style="color:#26704c">diverifikasi panitia</strong>
+          dan E-Ticket resmi Anda kini telah diterbitkan.
+          Terima kasih telah bergabung di <strong>MAJALENGKA HALF MARATHON 21.1</strong> —
+          sampai jumpa di garis start! 🏁
+        </p>
+      </td>
+    </tr>
+
+    <!-- ============ C. TICKET INFORMATION ============ -->
+    <tr>
+      <td style="padding:22px 28px 6px 28px">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse">
+          <tr>
+            <td style="background-color:#f6f8fb;border:1px solid #e3e8f0;border-radius:12px;padding:16px 20px 8px 20px">
+              <div style="font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:bold;letter-spacing:3px;color:#00054a;text-transform:uppercase;margin-bottom:12px">
+                DETAIL TIKET ANDA
+              </div>
+              <table role="presentation" class="info-table" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse">
+                <tr>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#607084;padding:7px 0;border-bottom:1px dashed #dde3ec">Nama Peserta</td>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#151b2e;text-align:right;padding:7px 0;border-bottom:1px dashed #dde3ec">Rani Kusumawati (DUMMY)</td>
+                </tr>
+                <tr>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#607084;padding:7px 0;border-bottom:1px dashed #dde3ec">Nomor Registrasi</td>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#151b2e;text-align:right;padding:7px 0;border-bottom:1px dashed #dde3ec">MHM27-00001</td>
+                </tr>
+                <tr>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#607084;padding:7px 0;border-bottom:1px dashed #dde3ec">Nomor E-Ticket</td>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#151b2e;text-align:right;padding:7px 0;border-bottom:1px dashed #dde3ec">TKT-MHM27-00001</td>
+                </tr>
+                <tr>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#607084;padding:7px 0;border-bottom:1px dashed #dde3ec">Kategori Lomba</td>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#151b2e;text-align:right;padding:7px 0;border-bottom:1px dashed #dde3ec">Half Marathon Open (DUMMY)</td>
+                </tr>
+                <tr>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#607084;padding:7px 0;border-bottom:1px dashed #dde3ec">Nama BIB / Ukuran Jersey</td>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#151b2e;text-align:right;padding:7px 0;border-bottom:1px dashed #dde3ec">RANI 21 · M</td>
+                </tr>
+                <tr>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#607084;padding:7px 0;border-bottom:1px dashed #dde3ec">Status Pembayaran</td>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:#26704c;text-align:right;padding:7px 0;border-bottom:1px dashed #dde3ec">Confirmed — Pembayaran Terverifikasi</td>
+                </tr>
+                <tr>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#607084;padding:7px 0">Tanggal &amp; Lokasi Acara</td>
+                  <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#151b2e;text-align:right;padding:7px 0">Minggu, 18 Juli 2027<br>Majalengka Kota</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- ============ D. QR CODE — tautan verifikasi server ============ -->
+    <tr>
+      <td align="center" style="padding:26px 28px 10px 28px">
+        <table role="presentation" width="260" cellpadding="0" cellspacing="0" border="0" style="width:260px;border-collapse:collapse">
+          <tr>
+            <td align="center" style="background-color:#ffffff;border:1px solid #e3e8f0;border-radius:14px;padding:20px 18px 14px 18px">
+              <img src="preview-assets/qr-dummy.png" width="200" height="200" alt="QR Code verifikasi E-Ticket TKT-MHM27-00001" style="display:block;width:200px;height:200px;margin:0 auto;border-radius:8px">
+              <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;letter-spacing:1px;color:#00054a;margin-top:12px">
+                TUNJUKKAN QR INI SAAT CHECK-IN
+              </div>
+              <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#607084;margin-top:4px">
+                TKT-MHM27-00001
+              </div>
+            </td>
+          </tr>
+        </table>
+        <p style="font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#607084;line-height:1.6;margin:12px 0 0 0">
+          QR memuat token verifikasi unik — divalidasi langsung ke server panitia,
+          tanpa data pribadi di dalamnya.
+        </p>
+      </td>
+    </tr>
+
+    <!-- ============ E. DOWNLOAD BUTTON — signed URL PDF ============ -->
+    <tr>
+      <td align="center" style="padding:18px 28px 8px 28px">
+        <!--[if mso]>
+        <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="#dummy-download" style="height:52px;v-text-anchor:middle;width:340px" arcsize="25%" strokecolor="#b8962f" fillcolor="#d4af37">
+          <w:anchorlock/>
+          <center style="color:#15100a;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;letter-spacing:1px">DOWNLOAD YOUR E-TICKET</center>
+        </v:roundrect>
+        <![endif]-->
+        <!--[if !mso]><!-- -->
+        <a href="#dummy-download" class="cta-button" target="_blank" rel="noopener"
+           style="display:inline-block;width:340px;max-width:100%;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;letter-spacing:1px;color:#15100a;text-decoration:none;text-align:center;background-color:#d4af37;background-image:linear-gradient(135deg,#f4d77d,#d4af37);border-radius:12px;padding:16px 24px;box-shadow:0 4px 14px rgba(212,175,55,0.35)">
+          DOWNLOAD YOUR E-TICKET ⬇
+        </a>
+        <!--<![endif]-->
+        <p style="font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#607084;line-height:1.6;margin:14px 0 0 0">
+          Tombol membuka PDF E-Ticket Anda melalui tautan resmi berbatas waktu.
+          Simpan berkasnya di ponsel/komputer. Bila tautan kedaluwarsa, buka kembali
+          halaman konfirmasi pendaftaran Anda atau hubungi panitia.
+        </p>
+      </td>
+    </tr>
+
+    <!-- ============ F. EVENT INFORMATION — petunjuk peserta ============ -->
+    <tr>
+      <td style="padding:26px 28px 6px 28px">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#00054a;border-radius:12px;border-collapse:collapse">
+          <tr>
+            <td style="padding:20px 22px">
+              <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;letter-spacing:3px;color:#f4d77d;text-transform:uppercase;margin-bottom:12px">
+                INFORMASI SEBELUM RACE DAY
+              </div>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse">
+                <tr>
+                  <td class="stack-cell" width="50%" valign="top" style="padding-right:10px">
+                    <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.7;color:#e6e9f4">
+                      ▸ Bawa E-Ticket (PDF digital / cetak) &amp; dokumen identitas asli saat race pack collection.<br>
+                      ▸ Datang minimal 60 menit sebelum waktu start kategori Anda.
+                    </div>
+                  </td>
+                  <td class="stack-cell" width="50%" valign="top" style="padding-left:10px">
+                    <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.7;color:#e6e9f4">
+                      ▸ Pakai jersey resmi event dengan nomor BIB terpasang.<br>
+                      ▸ Ikuti arahan panitia &amp; rute resmi lomba di Majalengka Kota.
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.7;color:#c3cbe0;margin-top:14px;padding-top:14px;border-top:1px solid rgba(212,175,55,0.35)">
+                Butuh bantuan? Panitia siap membantu:<br>
+                ✉ <a href="mailto:admin@ditiketinaja.com" style="color:#f4d77d;text-decoration:none">admin@ditiketinaja.com</a>
+                &nbsp;·&nbsp;
+                ☎ +62 811-2344-742
+                &nbsp;·&nbsp;
+                <a href="https://wa.me/628112344742" target="_blank" rel="noopener" style="color:#f4d77d;text-decoration:none">WhatsApp Panitia</a>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- ============ G. FOOTER — identitas penyelenggara ============ -->
+    <tr>
+      <td style="padding:26px 28px 28px 28px;border-top:1px solid #e3e8f0">
+        <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.7;color:#607084;text-align:center">
+          <strong style="color:#151b2e">Panitia MAJALENGKA HALF MARATHON 21.1 — DitiketinAja</strong><br>
+          <a href="mailto:admin@ditiketinaja.com" style="color:#00054a;text-decoration:none">admin@ditiketinaja.com</a>
+          &nbsp;·&nbsp; +62 811-2344-742<br>
+          <a href="https://ditiketinaja.com" target="_blank" rel="noopener" style="color:#00054a;text-decoration:none">Website</a>
+          &nbsp;·&nbsp;
+          <a href="https://www.instagram.com/ditiketinaja_/" target="_blank" rel="noopener" style="color:#00054a;text-decoration:none">Instagram</a>
+          &nbsp;·&nbsp;
+          <a href="https://www.tiktok.com/@ditiketinaja_" target="_blank" rel="noopener" style="color:#00054a;text-decoration:none">TikTok</a>
+        </div>
+        <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#8b97a8;text-align:center;margin-top:14px;padding-top:14px;border-top:1px solid #eef1f6">
+          Email otomatis dari sistem pendaftaran MAJALENGKA HALF MARATHON 21.1 — mohon tidak dibalas.<br>
+          © 2027 Panitia MAJALENGKA HALF MARATHON 21.1 — DitiketinAja. All rights reserved.
+        </div>
+      </td>
+    </tr>
+  </table>
+  <!-- =================== /KARTU UTAMA =================== -->
+
+</td>
+</tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!--
+============================================================================
+ MAJALENGKA HALF MARATHON 21.1 — TEMPLATE EMAILJS GENERIK (NOTIFIKASI)
+============================================================================
+ Dipakai untuk: penolakan pembayaran (ke peserta) dan pemberitahuan
+ pendaftaran baru (ke admin).
+
+ CARA PAKAI:
+ 1. EmailJS Dashboard → Email Templates → New Template.
+ 2. Nama template : "Notifikasi Umum Majalengka HM 21.1"
+    Subject        : Pembayaran Ditolak — MHM27-00001 (DUMMY)
+    Content        : tempel kode <table> di bawah (tanpa komentar ini).
+ 3. Simpan → salin Template ID → set secret:
+      supabase secrets set EMAILJS_TEMPLATE_ID_GENERIC=<template_id_baru>
+
+ VARIABEL:
+   Rani Kusumawati (DUMMY)      nama penerima (peserta / "Panitia")
+   rani.dummy@example.com     email penerima (identitas)
+   MAJALENGKA HALF MARATHON 21.1   nama event (header)
+   Pembayaran Ditolak — MHM27-00001 (DUMMY)      subjek email — dibangun server-side
+   <p>Halo <strong>Rani Kusumawati (DUMMY)</strong>,</p><p>Mohon maaf, bukti pembayaran pendaftaran Anda dengan nomor <strong>MHM27-00001</strong> <strong style="color:#ad3d39">tidak dapat diverifikasi</strong> oleh panitia.</p><p><strong>Alasan:</strong> Nominal transfer tidak sesuai harga kategori (DUMMY).</p><p>Silakan hubungi panitia untuk informasi lebih lanjut.</p> isi pesan HTML — dibangun server-side dari data
+                    tervalidasi & di-escape (rejectionEmailHtml /
+                    adminNotifyEmailHtml di _shared/notify.ts)
+============================================================================
+-->
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<title>Pembayaran Ditolak — MHM27-00001 (DUMMY)</title>
+<style>
+  @media only screen and (max-width:600px){
+    .container{width:100%!important}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;width:100%;background-color:#eef1f6">
+
+<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;line-height:1px;color:#eef1f6">
+  MAJALENGKA HALF MARATHON 21.1 — Pembayaran Ditolak — MHM27-00001 (DUMMY)
+</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#eef1f6;border-collapse:collapse">
+<tr>
+<td align="center" style="padding:24px 12px 32px 12px">
+
+  <table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;background-color:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #d8dde6;border-collapse:collapse">
+
+    <!-- Header -->
+    <tr>
+      <td style="background-color:#00054a;padding:24px 28px 20px 28px;text-align:center;border-bottom:3px solid #d4af37">
+        <div style="font-family:Arial,Helvetica,sans-serif;font-size:9px;letter-spacing:4px;font-weight:bold;color:#f4d77d;text-transform:uppercase;margin:0 0 8px 0">
+          NOTIFIKASI RESMI
+        </div>
+        <div style="font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:bold;color:#ffffff;letter-spacing:1px;margin:0">
+          MAJALENGKA HALF MARATHON 21.1
+        </div>
+      </td>
+    </tr>
+
+    <!-- Isi pesan -->
+    <tr>
+      <td style="padding:28px 28px 10px 28px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.7;color:#1c2230">
+        <p>Halo <strong>Rani Kusumawati (DUMMY)</strong>,</p><p>Mohon maaf, bukti pembayaran pendaftaran Anda dengan nomor <strong>MHM27-00001</strong> <strong style="color:#ad3d39">tidak dapat diverifikasi</strong> oleh panitia.</p><p><strong>Alasan:</strong> Nominal transfer tidak sesuai harga kategori (DUMMY).</p><p>Silakan hubungi panitia untuk informasi lebih lanjut.</p>
+      </td>
+    </tr>
+
+    <!-- Footer -->
+    <tr>
+      <td style="padding:22px 28px 26px 28px;border-top:1px solid #e3e8f0">
+        <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#8b97a8;text-align:center;line-height:1.7">
+          Email otomatis dari sistem pendaftaran MAJALENGKA HALF MARATHON 21.1 — mohon tidak dibalas.<br>
+          © 2027 MAJALENGKA HALF MARATHON 21.1. All rights reserved.
+        </div>
+      </td>
+    </tr>
+  </table>
+
+</td>
+</tr>
+</table>
+</body>
+</html>
